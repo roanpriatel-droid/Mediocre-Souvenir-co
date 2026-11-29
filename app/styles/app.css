@@ -1580,6 +1580,33 @@ main {
   font-size: 15px;
 }
 
+.cart-subtotal dt,
+.cart-subtotal dd {
+  margin: 0;
+}
+
+/* The multi-buy saving, in the accent colour, and the total it leaves. */
+.cart-discount-line {
+  color: var(--msc-brick-ink);
+  font-size: 14px;
+}
+
+.cart-discount-line dd {
+  display: flex;
+}
+
+.cart-total-line {
+  border-top: 2px solid var(--msc-asphalt);
+  padding-top: 8px;
+  font-size: 17px;
+}
+
+.cart-shipping-note {
+  margin: -4px 0 0;
+  font-size: 12.5px;
+  opacity: 0.75;
+}
+
 .cart-ladder-hint {
   border: 2px dashed var(--msc-brick);
   background: var(--msc-cream-deep);

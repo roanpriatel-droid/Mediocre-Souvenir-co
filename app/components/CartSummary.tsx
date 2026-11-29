@@ -1,6 +1,7 @@
 import type {CartApiQueryFragment} from 'storefrontapi.generated';
 import type {CartLayout} from '~/components/CartMain';
 import {CartForm, Money, type OptimisticCart} from '@shopify/hydrogen';
+import type {CurrencyCode} from '@shopify/hydrogen/storefront-api-types';
 import {useEffect, useId, useRef, useState} from 'react';
 import {useFetcher} from 'react-router';
 import {trackEvent} from '~/lib/analytics';
@@ -18,6 +19,39 @@ export function CartSummary({cart, layout}: CartSummaryProps) {
   const discountCodeInputId = useId();
   const giftCardHeadingId = useId();
   const giftCardInputId = useId();
+  // Shopify reports one allocation per line, so "Collect two: 15% off" would
+  // otherwise appear once for each shirt. One row per discount, summed.
+  const discounts = Object.values(
+    (cart?.discountAllocations ?? []).reduce<
+      Record<
+        string,
+        {label: string; amount: {amount: string; currencyCode: CurrencyCode}}
+      >
+    >((rows, allocation) => {
+      const value = Number(allocation.discountedAmount.amount);
+      if (!(value > 0)) return rows;
+      const label =
+        ('title' in allocation && allocation.title) ||
+        ('code' in allocation && allocation.code) ||
+        'Discount';
+      const previous = rows[label] ? Number(rows[label].amount.amount) : 0;
+      rows[label] = {
+        label,
+        amount: {
+          amount: (previous + value).toFixed(2),
+          currencyCode: allocation.discountedAmount.currencyCode,
+        },
+      };
+      return rows;
+    }, {}),
+  );
+  // Free shipping is judged on what the shopper pays after the multi-buy
+  // discount, which is what Shopify's checkout does.
+  const discountedTotal = Number(
+    (discounts.length
+      ? cart?.cost?.totalAmount?.amount
+      : cart?.cost?.subtotalAmount?.amount) ?? 0,
+  );
 
   return (
     <div aria-labelledby={summaryId} className={className}>
@@ -32,9 +66,32 @@ export function CartSummary({cart, layout}: CartSummaryProps) {
           )}
         </dd>
       </dl>
-      <FreeShippingProgress
-        subtotal={Number(cart?.cost?.subtotalAmount?.amount ?? 0)}
-      />
+      {/* The multi-buy discount is applied by Shopify as soon as the cart
+          qualifies, so show it here rather than letting it first appear at
+          checkout. */}
+      {discounts.map((discount, index) => (
+        <dl
+          // eslint-disable-next-line react/no-array-index-key
+          key={index}
+          role="group"
+          className="cart-subtotal cart-discount-line"
+        >
+          <dt>{discount.label}</dt>
+          <dd>
+            −<Money data={discount.amount} />
+          </dd>
+        </dl>
+      ))}
+      {discounts.length > 0 && cart?.cost?.totalAmount?.amount ? (
+        <dl role="group" className="cart-subtotal cart-total-line">
+          <dt>Total</dt>
+          <dd>
+            <Money data={cart.cost.totalAmount} />
+          </dd>
+        </dl>
+      ) : null}
+      <p className="cart-shipping-note">Shipping is calculated at checkout.</p>
+      <FreeShippingProgress subtotal={discountedTotal} />
       <CollectLadderHint quantity={cart?.totalQuantity ?? 0} />
 
       {/*
