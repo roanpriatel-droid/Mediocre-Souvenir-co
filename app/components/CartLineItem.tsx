@@ -67,22 +67,19 @@ export function CartLineItem({
             </p>
           </Link>
           <ProductPrice price={line?.cost?.totalAmount} />
+          {/* Colour and size, so the shopper can confirm what they picked.
+              (The Town/Region line attributes stay on the order for
+              fulfilment; the title already names the town.) */}
           <ul>
-            {/* town tees carry their real identity in line attributes
-                (mock.shop stand-in variant) — prefer those when present */}
-            {(line.attributes?.length
-              ? line.attributes.map((attr) => ({
-                  name: attr.key,
-                  value: attr.value ?? '',
-                }))
-              : selectedOptions
-            ).map((option) => (
-              <li key={option.name}>
-                <small>
-                  {option.name}: {option.value}
-                </small>
-              </li>
-            ))}
+            {selectedOptions
+              .filter((option) => option.value !== 'Default Title')
+              .map((option) => (
+                <li key={option.name}>
+                  <small>
+                    {optionLabel(option.name)}: {option.value}
+                  </small>
+                </li>
+              ))}
           </ul>
           <CartLineQuantity line={line} />
         </div>
@@ -206,4 +203,11 @@ function CartLineUpdateButton({
  */
 function getUpdateKey(lineIds: string[]) {
   return [CartForm.ACTIONS.LinesUpdate, ...lineIds].join('-');
+}
+
+/** "Colors" / "Sizes" from the print provider read as "Colour" / "Size". */
+function optionLabel(name: string): string {
+  if (/colou?r/i.test(name)) return 'Colour';
+  if (/size/i.test(name)) return 'Size';
+  return name;
 }

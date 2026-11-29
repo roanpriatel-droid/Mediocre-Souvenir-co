@@ -265,7 +265,13 @@ function CartBanner() {
   return (
     <CartBadge
       count={cart?.totalQuantity ?? 0}
-      subtotal={Number(cart?.cost?.subtotalAmount?.amount ?? 0)}
+      // After the multi-buy discount, which is what checkout judges free
+      // shipping on.
+      subtotal={Number(
+        cart?.cost?.totalAmount?.amount ??
+          cart?.cost?.subtotalAmount?.amount ??
+          0,
+      )}
     />
   );
 }
