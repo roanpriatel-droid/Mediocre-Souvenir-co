@@ -14,7 +14,7 @@ import {
  * landing page for "[city] t-shirt" — title tag, meta description, H1,
  * alt text, and structured data are all derived from the town fields, so
  * a new SKU is fully SEO-complete on creation with zero manual work.
- * Prices are $48 USD everywhere — see PRICE in catalog/types.
+ * Prices are $42 USD everywhere — see PRICE in catalog/types.
  */
 
 export const SITE_NAME = 'Mediocre Souvenir Co.';

@@ -375,7 +375,7 @@ export default function CollectionPage() {
                 <strong>4</strong> prints
               </>,
               <>
-                <strong>$48</strong> each
+                <strong>$42</strong> each
               </>,
             ]}
             map={

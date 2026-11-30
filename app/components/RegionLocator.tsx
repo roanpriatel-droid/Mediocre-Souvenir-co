@@ -178,7 +178,7 @@ export function RegionLocator({
               <span className="nmap-card-count">
                 {isFocus
                   ? `One of ${map.pins.length} towns we sell in ${regionName}`
-                  : `${pin.prints} ${pin.prints === 1 ? 'print' : 'prints'} · $48 each`}
+                  : `${pin.prints} ${pin.prints === 1 ? 'print' : 'prints'} · $42 each`}
               </span>
             </div>
           </>

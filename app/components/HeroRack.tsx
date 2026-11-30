@@ -101,7 +101,7 @@ export function HeroRack({
 
         <ul className="hr-proof">
           <li>
-            <strong>$48</strong>
+            <strong>$42</strong>
             <span>a shirt</span>
           </li>
           <li>

@@ -31,7 +31,7 @@ export const meta: Route.MetaFunction = ({data}) => {
   const description =
     `Faux-vintage ${town.name}, ${where} souvenir t-shirts in ` +
     `${prints.length} ${prints.length === 1 ? 'print' : 'prints'}` +
-    ` (${prints.join(', ')}). Garment-dyed Comfort Colors 1717, $48 USD, ` +
+    ` (${prints.join(', ')}). Garment-dyed Comfort Colors 1717, $42 USD, ` +
     `10% off two, free US shipping over $75.`;
   return [
     {title},
@@ -151,7 +151,7 @@ export default function TownPage() {
       a:
         `Yes. Mediocre Souvenir Co. makes a ${town.place} souvenir t-shirt in ` +
         `${prints.length} ${prints.length === 1 ? 'print' : 'prints'}: ` +
-        `${prints.join(', ')}. Each is $48 USD on a garment-dyed Comfort ` +
+        `${prints.join(', ')}. Each is $42 USD on a garment-dyed Comfort ` +
         `Colors 1717 heavyweight tee.`,
     },
     {
@@ -210,7 +210,7 @@ export default function TownPage() {
                 {prints.length === 1 ? 'print' : 'prints'}
               </>,
               <>
-                <strong>$48</strong> each
+                <strong>$42</strong> each
               </>,
               <>{foundedLabel(copy)}</>,
             ]}
@@ -244,7 +244,7 @@ export default function TownPage() {
             {sellLine(town.name, copy)} {copy.tourism}
           </p>
           <span className="msc-kicker msc-kicker--navy">
-            {prints.length} {prints.length === 1 ? 'print' : 'prints'} · $48 USD
+            {prints.length} {prints.length === 1 ? 'print' : 'prints'} · $42 USD
             · collect 2 and save 10% · {foundedLabel(copy)}
           </span>
         </PlaceBanner>

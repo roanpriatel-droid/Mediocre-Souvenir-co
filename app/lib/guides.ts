@@ -37,7 +37,7 @@ export const GUIDES: Article[] = [
       '## If they moved from a town we do not carry yet',
       'Tell us. The [request list](/request-a-town) decides what we print next, and a town with enough requests moves up the queue. We will email you when it is ready, which is a perfectly respectable gift in itself if the timing works.',
       '## The part about money',
-      'Each shirt is $48 USD. Two shirts are 10% off, three or more are 15% off, applied automatically at checkout. That makes the obvious move buying one for them and one for whoever else left the same town, which is usually a sibling. Shipping to the US is $7.95, and free on orders of $75 or more; Canada is $12.95 for the first shirt.',
+      'Each shirt is $42 USD. Two shirts are 10% off, three or more are 15% off, applied automatically at checkout. That makes the obvious move buying one for them and one for whoever else left the same town, which is usually a sibling. Shipping to the US is $7.95, and free on orders of $75 or more; Canada is $12.95 for the first shirt.',
     ],
     faq: [
       {
@@ -134,7 +134,7 @@ export const GUIDES: Article[] = [
     faq: [
       {
         q: 'What are good gifts for someone from a Rust Belt city?',
-        a: 'Something that names their actual city, not the region. Mediocre Souvenir Co. makes faux-vintage souvenir t-shirts for Rust Belt cities including Toledo, Akron, Dayton, Youngstown, Flint, Erie, Scranton, Buffalo, Gary and Rockford, at $48 USD each.',
+        a: 'Something that names their actual city, not the region. Mediocre Souvenir Co. makes faux-vintage souvenir t-shirts for Rust Belt cities including Toledo, Akron, Dayton, Youngstown, Flint, Erie, Scranton, Buffalo, Gary and Rockford, at $42 USD each.',
       },
       {
         q: 'Where can I buy a vintage-style shirt for my hometown?',

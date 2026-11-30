@@ -59,7 +59,7 @@ export function HeroCollage({
         </div>
         <ul className="hero2-proof">
           <li>
-            <strong>$48</strong> a shirt
+            <strong>$42</strong> a shirt
           </li>
           <li>
             <strong>10% off</strong> two, 15% off three

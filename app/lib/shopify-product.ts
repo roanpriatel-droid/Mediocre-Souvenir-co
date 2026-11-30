@@ -7,7 +7,7 @@ import type {Storefront} from '@shopify/hydrogen';
  * year, the one thing the place is known for, the generative artwork. The
  * store owns *commerce*: real variants, real prices, real stock. This module
  * fetches the second half and leaves the first alone, so a PDP can show a
- * live $48.00 CAD variant price and a certificate of mediocre authenticity on
+ * live $42.00 CAD variant price and a certificate of mediocre authenticity on
  * the same page without either source pretending to be the other.
  *
  * Returns null on any failure. The PDP falls back to the catalog stand-in,
@@ -194,7 +194,7 @@ export function variantForSize(
   );
 }
 
-/** "$48.00" / "US$48.00" — Intl does the work so the market decides. */
+/** "$42.00" / "US$42.00" — Intl does the work so the market decides. */
 export function formatMoney(money: {
   amount: string;
   currencyCode: string;

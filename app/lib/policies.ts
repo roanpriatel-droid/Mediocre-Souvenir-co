@@ -359,7 +359,7 @@ const terms: PolicyDoc = {
     {
       heading: 'Pricing and the discount ladder',
       bullets: [
-        'Shirts are $48 USD in sizes S to XL, $54 in 2XL and $61 in 3XL, everywhere we ship. The store prices, charges, and refunds in US dollars; a card issued elsewhere is billed in USD and your bank applies its own conversion.',
+        'Shirts are $42 USD in sizes S to XL, $47 in 2XL and $52 in 3XL, everywhere we ship. The store prices, charges, and refunds in US dollars; a card issued elsewhere is billed in USD and your bank applies its own conversion.',
         'Two or more shirts save 10%; three or more save 15%. It applies automatically at checkout, mixes and matches across any towns, and needs no code.',
         'Prices exclude tax and shipping, both shown before you pay.',
         'Prices can change, but never for an order already confirmed.',

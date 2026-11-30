@@ -64,15 +64,15 @@ export interface Region {
 }
 
 /**
- * One price, one currency: $48 USD to both markets. The store's currency is
+ * One price, one currency: $42 USD to both markets. The store's currency is
  * USD and USD is its only presentment currency, so a Canadian buyer is quoted
- * and charged US dollars too — say so wherever a number appears, because "$48"
+ * and charged US dollars too — say so wherever a number appears, because "$42"
  * reads as CAD in Canada and a surprise at checkout is how you earn a
  * chargeback. (Selling CAD at home would mean changing the shop currency and
  * adding a fixed-price USD catalogue for the US market.)
  */
-export const PRICE = {amount: '48.00', currencyCode: 'USD'} as const;
-export const DISPLAY_PRICE = '$48 USD';
+export const PRICE = {amount: '42.00', currencyCode: 'USD'} as const;
+export const DISPLAY_PRICE = '$42 USD';
 
 export function localeFor(country: Region['country']): string {
   return country === 'United States' ? 'en-US' : 'en-CA';

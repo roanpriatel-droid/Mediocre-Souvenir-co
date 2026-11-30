@@ -99,7 +99,7 @@ export function siteGraph(origin: string) {
         description:
           'Faux-vintage souvenir t-shirts for more than 650 overlooked towns ' +
           'across Canada and the United States, printed on garment-dyed ' +
-          'Comfort Colors 1717 heavyweight cotton. $48 USD a shirt, 10% off ' +
+          'Comfort Colors 1717 heavyweight cotton. $42 USD a shirt, 10% off ' +
           'two, 15% off three or more. Ships to Canada, the US and worldwide.',
         areaServed: ['CA', 'US'],
         email: 'mediocresouvenir@stratosync.solutions',
