@@ -375,7 +375,7 @@ export default function CollectionPage() {
                 <strong>4</strong> prints
               </>,
               <>
-                <strong>$36</strong> each
+                <strong>$48</strong> each
               </>,
             ]}
             map={
@@ -388,7 +388,7 @@ export default function CollectionPage() {
             }
           >
             <p className="pband-deal">
-              Collect 2, save 15% · Collect 3, save 20%
+              Collect 2, save 10% · Collect 3, save 15%
             </p>
           </PlaceBand>
           <TownStrip
@@ -419,7 +419,7 @@ export default function CollectionPage() {
                 const total = data.derived?.total ?? visible.length;
                 return `${total} ${total === 1 ? 'souvenir' : 'souvenirs'} · `;
               })()}
-              collect 2 and save 15%
+              collect 2 and save 10%
             </span>
           )}
         </PlaceBanner>
@@ -571,7 +571,7 @@ export default function CollectionPage() {
                     <Link
                       to="/collections/all-souvenirs"
                       className="deal-tile"
-                      aria-label="Collect three shirts and save 20%"
+                      aria-label="Collect three shirts and save 15%"
                     >
                       <span className="deal-tile-kicker">
                         The collector&rsquo;s deal
@@ -579,9 +579,9 @@ export default function CollectionPage() {
                       <span className="deal-tile-big">
                         3<small>shirts</small>
                       </span>
-                      <span className="deal-tile-title">20% off</span>
+                      <span className="deal-tile-title">15% off</span>
                       <span className="deal-tile-note">
-                        Two is 15% off. Mix any towns, applied at checkout.
+                        Two is 10% off. Mix any towns, applied at checkout.
                       </span>
                     </Link>
                   )}

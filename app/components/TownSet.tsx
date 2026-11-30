@@ -20,7 +20,7 @@ const optionValue = (variant: SetProduct['variants'][number], name: RegExp) =>
 
 /**
  * "Take the whole set": every print of one town, in one colour and size, into
- * the cart in a single press. Three or more shirts are 20% off at checkout,
+ * the cart in a single press. Three or more shirts are 15% off at checkout,
  * so a four-print town is the best deal on the page.
  *
  * Only colours and sizes that every print offers are listed, so the button
@@ -91,7 +91,7 @@ export function TownSet({
         </h2>
         <p>
           ${discounted.toFixed(2)} instead of ${full.toFixed(2)}.{' '}
-          {products.length >= 3 ? '20%' : '15%'} off, applied at checkout.
+          {products.length >= 3 ? '15%' : '10%'} off, applied at checkout.
         </p>
       </div>
       <div className="town-set-controls">

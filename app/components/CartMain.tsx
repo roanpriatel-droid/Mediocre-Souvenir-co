@@ -128,9 +128,9 @@ function CartUpsell({
   const qty = cart?.totalQuantity ?? 0;
   const line =
     qty === 1
-      ? 'One more town saves 15% on both.'
+      ? 'One more town saves 10% on both.'
       : qty === 2
-        ? 'A third town makes it 20% off everything.'
+        ? 'A third town makes it 15% off everything.'
         : 'For the drawer.';
 
   return (

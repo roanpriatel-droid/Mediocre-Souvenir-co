@@ -101,16 +101,16 @@ export function HeroRack({
 
         <ul className="hr-proof">
           <li>
-            <strong>$36</strong>
+            <strong>$48</strong>
             <span>a shirt</span>
           </li>
           <li>
-            <strong>20% off</strong>
+            <strong>15% off</strong>
             <span>three or more</span>
           </li>
           <li>
             <strong>Free shipping</strong>
-            <span>over $60, CA &amp; US</span>
+            <span>over $75, US</span>
           </li>
           <li>
             <strong>30 days</strong>

@@ -19,7 +19,7 @@ export const meta: Route.MetaFunction = ({data}) => [
 const FAQS = [
   {
     q: 'How long does shipping take? Honestly?',
-    a: 'Longer than you would like, and we are sorry about that. Every shirt is printed after you order it, so allow 5–10 business days before it even moves, then transit on top. We could hold stock and ship it tomorrow; we would then be a warehouse with a landfill problem. Free over $60 USD in Canada and the US, which does not make the wait shorter but does make it cheaper. We ship worldwide from $10; allow 13–35 days for transit outside North America.',
+    a: 'Longer than you would like, and we are sorry about that. Every shirt is printed after you order it, so allow 5–10 business days before it even moves, then transit on top. We could hold stock and ship it tomorrow; we would then be a warehouse with a landfill problem. Free over $75 USD in the US, which does not make the wait shorter but does make it cheaper. Canada is $12.95 for the first shirt and we ship worldwide from $13.95; allow 13–35 days for transit outside North America.',
   },
   {
     q: 'What if I do not like it?',
@@ -27,7 +27,7 @@ const FAQS = [
   },
   {
     q: 'How does the collect-more discount work?',
-    a: 'Two or more shirts save 15%, three or more save 20%. It applies automatically at checkout, mixes and matches across any towns, and requires no code.',
+    a: 'Two or more shirts save 10%, three or more save 15%. It applies automatically at checkout, mixes and matches across any towns, and requires no code.',
   },
   {
     q: 'What shirt do you print on?',

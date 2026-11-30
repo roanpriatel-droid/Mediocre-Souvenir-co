@@ -14,7 +14,7 @@ import {
  * landing page for "[city] t-shirt" — title tag, meta description, H1,
  * alt text, and structured data are all derived from the town fields, so
  * a new SKU is fully SEO-complete on creation with zero manual work.
- * Prices are $36 USD everywhere — see PRICE in catalog/types.
+ * Prices are $48 USD everywhere — see PRICE in catalog/types.
  */
 
 export const SITE_NAME = 'Mediocre Souvenir Co.';
@@ -29,7 +29,7 @@ export function townDescription(town: TownProduct): string {
     `A genuine faux-vintage ${town.city}, ${town.provinceState} souvenir t-shirt. ` +
     `${town.knownFor}. Garment-dyed Comfort Colors 1717 heavyweight cotton, ` +
     `printed with the respect a town of ${town.population.toLocaleString(localeFor(town.country))} deserves. ` +
-    `${DISPLAY_PRICE} — collect 2 and save 15%. Ships worldwide from the US.`
+    `${DISPLAY_PRICE} — collect 2 and save 10%. Ships worldwide from the US.`
   );
 }
 
@@ -80,7 +80,7 @@ export function regionDescription(region: Region, townCount: number): string {
   return (
     `Faux-vintage souvenir t-shirts for ${townCount} overlooked ${region.name} ` +
     `towns — every one commemorated with the reverence a Hawaii gift shop would use. ` +
-    `Garment-dyed heavyweight tees, ${DISPLAY_PRICE} each, collect 2 and save 15%.`
+    `Garment-dyed heavyweight tees, ${DISPLAY_PRICE} each, collect 2 and save 10%.`
   );
 }
 
@@ -112,7 +112,7 @@ export function townJsonLd(town: TownProduct, origin: string) {
       shippingDetails: {
         '@type': 'OfferShippingDetails',
         shippingDestination: {'@type': 'DefinedRegion', addressCountry: ['CA', 'US']},
-        shippingRate: {'@type': 'MonetaryAmount', value: '6.95', currency: 'USD'},
+        shippingRate: {'@type': 'MonetaryAmount', value: '7.95', currency: 'USD'},
       },
       url,
     },

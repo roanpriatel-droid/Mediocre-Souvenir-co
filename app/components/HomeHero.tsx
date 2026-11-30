@@ -152,7 +152,7 @@ export function HomeHero({
       {/*
         The terms.
 
-        $36 did not appear anywhere on this page — the first time a visitor saw
+        $48 did not appear anywhere on this page — the first time a visitor saw
         a price was the product page, after two clicks of investment. These are
         the four facts that pre-empt the four most common exits (too expensive,
         shipping will cost more, what if it doesn't fit, is there a discount),
@@ -161,11 +161,11 @@ export function HomeHero({
       */}
       <p className="hero-terms">
         <span>
-          <strong>$36</strong> a shirt, USD
+          <strong>$48</strong> a shirt, USD
         </span>
-        <span>Free shipping over $60</span>
+        <span>Free US shipping over $75</span>
         <span>30-day returns</span>
-        <span>15% off two, 20% off three</span>
+        <span>10% off two, 15% off three</span>
       </p>
 
       {/*
@@ -200,7 +200,7 @@ export function HomeHero({
       <div className="hero-back">
         <span>{totalProducts.toLocaleString('en-CA')} souvenirs</span>
         <span>{openRegions} regions</span>
-        <span>Free shipping over $60</span>
+        <span>Free US shipping over $75</span>
       </div>
     </section>
   );

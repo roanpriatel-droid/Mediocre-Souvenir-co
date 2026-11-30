@@ -37,7 +37,7 @@ export const GUIDES: Article[] = [
       '## If they moved from a town we do not carry yet',
       'Tell us. The [request list](/request-a-town) decides what we print next, and a town with enough requests moves up the queue. We will email you when it is ready, which is a perfectly respectable gift in itself if the timing works.',
       '## The part about money',
-      'Each shirt is $36 USD. Two shirts are 15% off, three or more are 20% off, applied automatically at checkout. That makes the obvious move buying one for them and one for whoever else left the same town, which is usually a sibling. Shipping to Canada and the US is $6.95, and free on orders of $60 or more.',
+      'Each shirt is $48 USD. Two shirts are 10% off, three or more are 15% off, applied automatically at checkout. That makes the obvious move buying one for them and one for whoever else left the same town, which is usually a sibling. Shipping to the US is $7.95, and free on orders of $75 or more; Canada is $12.95 for the first shirt.',
     ],
     faq: [
       {
@@ -89,7 +89,7 @@ export const GUIDES: Article[] = [
       '## The Maritimes and the Rock',
       'Moncton has Magnetic Hill, where a car in neutral appears to roll uphill. Science has an explanation and Moncton has a gift shop, and only one of them is open on Sunday. Truro is the hub town where every Nova Scotia road eventually meets every other one. Gander, near the end of the line, became the town that took in thousands of stranded air passengers in September 2001 and has been quietly famous for its kindness ever since.',
       '## Collecting the set',
-      'Two shirts are 15% off and three or more are 20% off, so a road trip is the rare case where buying a souvenir at every stop is the financially responsible option. Shipping to Canada is $6.95, free on orders of $60 or more. The whole [Canada collection](/collections/canada) covers every province and territory.',
+      'Two shirts are 10% off and three or more are 15% off, so a road trip is the rare case where buying a souvenir at every stop is the financially responsible option. Shipping to Canada is $12.95 for the first shirt and $5.50 for each one after. The whole [Canada collection](/collections/canada) covers every province and territory.',
     ],
     faq: [
       {
@@ -98,7 +98,7 @@ export const GUIDES: Article[] = [
       },
       {
         q: 'Is there a discount for buying several souvenir shirts?',
-        a: 'Yes. Two shirts are 15% off and three or more are 20% off, applied automatically at checkout. You can mix any towns and styles.',
+        a: 'Yes. Two shirts are 10% off and three or more are 15% off, applied automatically at checkout. You can mix any towns and styles.',
       },
     ],
   },
@@ -134,7 +134,7 @@ export const GUIDES: Article[] = [
     faq: [
       {
         q: 'What are good gifts for someone from a Rust Belt city?',
-        a: 'Something that names their actual city, not the region. Mediocre Souvenir Co. makes faux-vintage souvenir t-shirts for Rust Belt cities including Toledo, Akron, Dayton, Youngstown, Flint, Erie, Scranton, Buffalo, Gary and Rockford, at $36 USD each.',
+        a: 'Something that names their actual city, not the region. Mediocre Souvenir Co. makes faux-vintage souvenir t-shirts for Rust Belt cities including Toledo, Akron, Dayton, Youngstown, Flint, Erie, Scranton, Buffalo, Gary and Rockford, at $48 USD each.',
       },
       {
         q: 'Where can I buy a vintage-style shirt for my hometown?',
@@ -164,7 +164,7 @@ export const GUIDES: Article[] = [
       '## Timing',
       'Every shirt is printed to order, so give it time. Delivery takes about 8 to 18 business days to the US and 11 to 22 to Canada, including printing, which at the slow end is close to a month. Our honest advice for anything with a date attached is to order a month ahead. If Christmas is closer than that, order anyway and wrap a printed picture of the shirt: the real one turning up in January is, for this particular brand, entirely in character.',
       '## Buying for the whole family',
-      'Two shirts are 15% off and three or more are 20% off, automatically. Families who all come from the same place tend to end up in matching shirts, which is either a lovely tradition or a photograph they will be shown at future weddings. Possibly both.',
+      'Two shirts are 10% off and three or more are 15% off, automatically. Families who all come from the same place tend to end up in matching shirts, which is either a lovely tradition or a photograph they will be shown at future weddings. Possibly both.',
     ],
     faq: [
       {

@@ -417,9 +417,9 @@ function MegaContent({
       >
         <span className="mega-promo-kicker">The collector&rsquo;s deal</span>
         <span className="mega-promo-title">
-          Two shirts, 15% off.
+          Two shirts, 10% off.
           <br />
-          Three or more, 20% off.
+          Three or more, 15% off.
         </span>
         <span className="mega-promo-note">
           Mix any towns. Applied at checkout.

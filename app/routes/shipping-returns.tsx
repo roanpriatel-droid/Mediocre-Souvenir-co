@@ -19,7 +19,7 @@ export const meta: Route.MetaFunction = ({data}) => [
     name: 'description',
     content:
       'We ship everywhere, even places nicer than the ones on our shirts. ' +
-      'Printed to order in 5–10 business days, free over $60 USD, and 30-day ' +
+      'Printed to order in 5–10 business days, free US shipping over $75 USD, and 30-day ' +
       'returns with no interrogation.',
   },
   ...(data
@@ -39,7 +39,7 @@ export async function loader({request}: Route.LoaderArgs) {
 
 /** The four numbers people actually came for. */
 const FACTS = [
-  ['Free', 'Shipping over $60 USD'],
+  ['Free', 'US shipping over $75 USD'],
   ['5–10', 'Business days to print'],
   ['3–35', 'Business days in transit'],
   ['30', 'Days to send it back'],
@@ -70,19 +70,19 @@ const ROUTE_STOPS = [
 
 const RATES = [
   {
-    name: 'Standard · Canada or the US',
-    price: 'Free over $60',
-    note: 'Under $60 it is a flat $6.95, shown before you pay. Three to eight business days once the shirt is printed. Prices and thresholds are in US dollars, in both countries.',
+    name: 'Standard · the United States',
+    price: 'Free over $75',
+    note: 'Under $75 it is a flat $7.95, shown before you pay. Three to eight business days once the shirt is printed. Prices and thresholds are in US dollars.',
   },
   {
     name: 'Into Canada · the border',
-    price: 'Same rates',
-    note: 'The shirts are printed in Dania Beach, Florida, so a Canadian parcel is an import. Six to twelve business days, customs permitting, and the carrier may collect GST/HST and a handling fee on delivery — those are the recipient’s. We do not mark parcels as gifts and we do not understate their value.',
+    price: '$12.95 + $5.50',
+    note: 'Canada is a flat $12.95 for the first shirt and $5.50 for each one after it, with no free-shipping threshold, shown before you pay. The shirts are printed in Dania Beach, Florida, so a Canadian parcel is an import. Six to twelve business days, customs permitting, and the carrier may collect GST/HST and a handling fee on delivery — those are the recipient’s. We do not mark parcels as gifts and we do not understate their value.',
   },
   {
     name: 'Everywhere else',
-    price: 'From $10',
-    note: 'We ship worldwide from Florida: $10 for the first shirt and $4 for each one after it ($12.49 and $4 to the EU, $11.99 and $5 to Australia), quoted at checkout. The United Kingdom is paused for now. Allow 13 to 35 business days, and expect your country to want its VAT or duty before the carrier hands the parcel over. The free-shipping threshold is a North American arrangement and does not apply.',
+    price: 'From $13.95',
+    note: 'We ship worldwide from Florida: $13.95 for the first shirt and $5.50 for each one after it ($15.95 and $5.50 to the EU, $15.95 and $6.50 to Australia), quoted at checkout. The United Kingdom is paused for now. Allow 13 to 35 business days, and expect your country to want its VAT or duty before the carrier hands the parcel over. The free-shipping threshold applies to the United States only.',
   },
   {
     name: 'One speed',
@@ -129,7 +129,7 @@ const FAQS = [
   },
   {
     q: 'How much is shipping?',
-    a: 'In Canada and the United States: free over $60 — two shirts, once the multi-town discount applies — and a flat $6.95 below that. The EU: $12.49 for the first shirt and $4 for each one after. Australia: $11.99 and $5. Everywhere else: $10 and $4. We are not shipping to the United Kingdom at the moment. Every figure is US dollars, so a Canadian order is charged in USD too.',
+    a: 'In the United States: free over $75 — two shirts, once the multi-town discount applies — and a flat $7.95 below that. Canada: $12.95 for the first shirt and $5.50 for each one after. The EU: $15.95 and $5.50. Australia: $15.95 and $6.50. Everywhere else: $13.95 and $5.50. We are not shipping to the United Kingdom at the moment. Every figure is US dollars, so a Canadian order is charged in USD too.',
   },
   {
     q: 'How long until it arrives?',
@@ -285,10 +285,10 @@ export default function ShippingReturns() {
                 A note on the threshold
               </span>
               <p>
-                Free shipping is two shirts. Two shirts is 15% off anyway — the
+                Free US shipping is two shirts. Two shirts is 10% off anyway — the
                 ladder applies automatically, mix-and-match, no code to
-                remember. The threshold is North American; elsewhere shipping
-                is from $10 plus $4 a shirt. Every figure on this page is US
+                remember. The threshold is US-only; Canada is $12.95 plus $5.50
+                a shirt, and elsewhere shipping is from $13.95 plus $5.50 a shirt. Every figure on this page is US
                 dollars.
               </p>
               <Link className="msc-button msc-button--navy" to="/shop">

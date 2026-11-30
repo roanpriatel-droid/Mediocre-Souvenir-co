@@ -52,8 +52,8 @@ const shipping: PolicyDoc = {
     'and it is the whole point.',
   description:
     'Shipping times, rates, and tracking for Mediocre Souvenir Co. Printed to ' +
-    'order in North America — free shipping on orders over $60 USD in Canada ' +
-    'and the US.',
+    'order in North America — free shipping on US orders over $75 USD, ' +
+    'and flat-rate shipping to Canada.',
   sections: [
     {
       heading: 'Where we ship, and where from',
@@ -94,10 +94,11 @@ const shipping: PolicyDoc = {
     {
       heading: 'What it costs',
       bullets: [
-        'Canada and the United States: free standard shipping on orders over $60, and a flat $6.95 below that.',
-        'European Union: $12.49 for the first shirt and $4 for each additional shirt.',
-        'Australia: $11.99 for the first shirt and $5 for each additional shirt.',
-        'Everywhere else: $10 for the first shirt and $4 for each additional shirt. The free-shipping threshold does not apply outside North America.',
+        'United States: free standard shipping on orders over $75, and a flat $7.95 below that.',
+        'Canada: $12.95 for the first shirt and $5.50 for each additional shirt. Canadian orders are never free-shipped.',
+        'European Union: $15.95 for the first shirt and $5.50 for each additional shirt.',
+        'Australia: $15.95 for the first shirt and $6.50 for each additional shirt.',
+        'Everywhere else: $13.95 for the first shirt and $5.50 for each additional shirt. The free-shipping threshold applies to the United States only.',
         'We are not shipping to the United Kingdom at the moment. Orders to a UK address cannot be placed at checkout.',
         'Every figure on this store, shipping included, is US dollars.',
         'The rate is shown at checkout before you pay.',
@@ -358,8 +359,8 @@ const terms: PolicyDoc = {
     {
       heading: 'Pricing and the discount ladder',
       bullets: [
-        'Shirts are $36 USD everywhere we ship. The store prices, charges, and refunds in US dollars; a card issued elsewhere is billed in USD and your bank applies its own conversion.',
-        'Two or more shirts save 15%; three or more save 20%. It applies automatically at checkout, mixes and matches across any towns, and needs no code.',
+        'Shirts are $48 USD in sizes S to XL, $54 in 2XL and $61 in 3XL, everywhere we ship. The store prices, charges, and refunds in US dollars; a card issued elsewhere is billed in USD and your bank applies its own conversion.',
+        'Two or more shirts save 10%; three or more save 15%. It applies automatically at checkout, mixes and matches across any towns, and needs no code.',
         'Prices exclude tax and shipping, both shown before you pay.',
         'Prices can change, but never for an order already confirmed.',
       ],

@@ -59,13 +59,13 @@ export function HeroCollage({
         </div>
         <ul className="hero2-proof">
           <li>
-            <strong>$36</strong> a shirt
+            <strong>$48</strong> a shirt
           </li>
           <li>
-            <strong>15% off</strong> two, 20% off three
+            <strong>10% off</strong> two, 15% off three
           </li>
           <li>
-            <strong>Free shipping</strong> over $60 (CA &amp; US)
+            <strong>Free shipping</strong> over $75 (US)
           </li>
         </ul>
       </div>

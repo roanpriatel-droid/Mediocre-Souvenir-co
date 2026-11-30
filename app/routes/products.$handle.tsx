@@ -137,7 +137,7 @@ export async function loader({context, params, request}: Route.LoaderArgs) {
   // Siblings: the region collection when published, the derived catalogue
   // when it is not.
   // The same town's other prints: the natural second shirt, and the one
-  // that unlocks 15% off.
+  // that unlocks 10% off.
   const ownTown = townSlugOf(handle);
   // Every print of this town with its variants, for "Add the whole set".
   const setVariantsPromise: Promise<SetProduct[]> = ownTown
@@ -476,12 +476,12 @@ export default function ProductPage() {
               <strong>
                 3 for ${(Number(price.amount) * 3 * 0.8).toFixed(2)}
               </strong>{' '}
-              · 20% off three or more
+              · 15% off three or more
             </span>
           </div>
           <p className="pdp-price-note">
             {variant || samePrice ? 'USD' : 'From, USD'} · Garment-dyed Comfort
-            Colors 1717 · Two shirts 15% off
+            Colors 1717 · Two shirts 10% off
           </p>
 
           <p className="pdp-sell">{sellLine(town, copy)}</p>
@@ -687,7 +687,7 @@ export default function ProductPage() {
               <div className="msc-accordion-body">
                 <p>
                   Printed to order — allow 5–10 business days before it moves,
-                  then transit. Free over $60. Thirty-day returns.
+                  then transit. Free US shipping over $75. Thirty-day returns.
                 </p>
                 <ul className="policy-list">
                   {CARE_LINES.map((line) => (

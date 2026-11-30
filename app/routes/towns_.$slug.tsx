@@ -31,8 +31,8 @@ export const meta: Route.MetaFunction = ({data}) => {
   const description =
     `Faux-vintage ${town.name}, ${where} souvenir t-shirts in ` +
     `${prints.length} ${prints.length === 1 ? 'print' : 'prints'}` +
-    ` (${prints.join(', ')}). Garment-dyed Comfort Colors 1717, $36 USD, ` +
-    `15% off two, free shipping over $60 in Canada and the US.`;
+    ` (${prints.join(', ')}). Garment-dyed Comfort Colors 1717, $48 USD, ` +
+    `10% off two, free US shipping over $75.`;
   return [
     {title},
     {name: 'description', content: description},
@@ -151,7 +151,7 @@ export default function TownPage() {
       a:
         `Yes. Mediocre Souvenir Co. makes a ${town.place} souvenir t-shirt in ` +
         `${prints.length} ${prints.length === 1 ? 'print' : 'prints'}: ` +
-        `${prints.join(', ')}. Each is $36 USD on a garment-dyed Comfort ` +
+        `${prints.join(', ')}. Each is $48 USD on a garment-dyed Comfort ` +
         `Colors 1717 heavyweight tee.`,
     },
     {
@@ -163,7 +163,7 @@ export default function TownPage() {
     {
       q: 'Is there a discount for buying more than one?',
       a:
-        'Two shirts are 15% off and three or more are 20% off, applied ' +
+        'Two shirts are 10% off and three or more are 15% off, applied ' +
         'automatically at checkout. Mix any towns and prints.',
     },
     {
@@ -210,7 +210,7 @@ export default function TownPage() {
                 {prints.length === 1 ? 'print' : 'prints'}
               </>,
               <>
-                <strong>$36</strong> each
+                <strong>$48</strong> each
               </>,
               <>{foundedLabel(copy)}</>,
             ]}
@@ -224,7 +224,7 @@ export default function TownPage() {
             }
           >
             <p className="pband-deal">
-              Collect 2, save 15% · Collect 3, save 20%
+              Collect 2, save 10% · Collect 3, save 15%
             </p>
           </PlaceBand>
           <TownStrip
@@ -244,8 +244,8 @@ export default function TownPage() {
             {sellLine(town.name, copy)} {copy.tourism}
           </p>
           <span className="msc-kicker msc-kicker--navy">
-            {prints.length} {prints.length === 1 ? 'print' : 'prints'} · $36 USD
-            · collect 2 and save 15% · {foundedLabel(copy)}
+            {prints.length} {prints.length === 1 ? 'print' : 'prints'} · $48 USD
+            · collect 2 and save 10% · {foundedLabel(copy)}
           </span>
         </PlaceBanner>
       )}

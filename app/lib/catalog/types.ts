@@ -64,15 +64,15 @@ export interface Region {
 }
 
 /**
- * One price, one currency: $36 USD to both markets. The store's currency is
+ * One price, one currency: $48 USD to both markets. The store's currency is
  * USD and USD is its only presentment currency, so a Canadian buyer is quoted
- * and charged US dollars too — say so wherever a number appears, because "$36"
+ * and charged US dollars too — say so wherever a number appears, because "$48"
  * reads as CAD in Canada and a surprise at checkout is how you earn a
  * chargeback. (Selling CAD at home would mean changing the shop currency and
  * adding a fixed-price USD catalogue for the US market.)
  */
-export const PRICE = {amount: '36.00', currencyCode: 'USD'} as const;
-export const DISPLAY_PRICE = '$36 USD';
+export const PRICE = {amount: '48.00', currencyCode: 'USD'} as const;
+export const DISPLAY_PRICE = '$48 USD';
 
 export function localeFor(country: Region['country']): string {
   return country === 'United States' ? 'en-US' : 'en-CA';
@@ -84,8 +84,8 @@ export type Size = (typeof SIZES)[number];
 /** Collect-more ladder. Honored by a Shopify automatic discount at checkout. */
 export const LADDER = [
   {qty: 1, label: '1 Souvenir', deal: 'Full price', discount: 0},
-  {qty: 2, label: '2+ Souvenirs', deal: 'Save 15%', discount: 0.15},
-  {qty: 3, label: '3+ Souvenirs', deal: 'Save 20%', discount: 0.2},
+  {qty: 2, label: '2+ Souvenirs', deal: 'Save 10%', discount: 0.10},
+  {qty: 3, label: '3+ Souvenirs', deal: 'Save 15%', discount: 0.15},
 ] as const;
 
 export const COLORWAY_LABELS: Record<Colorway, string> = {

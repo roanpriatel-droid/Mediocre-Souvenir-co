@@ -19,7 +19,7 @@ export function CartSummary({cart, layout}: CartSummaryProps) {
   const discountCodeInputId = useId();
   const giftCardHeadingId = useId();
   const giftCardInputId = useId();
-  // Shopify reports one allocation per line, so "Collect two: 15% off" would
+  // Shopify reports one allocation per line, so "Collect two: 10% off" would
   // otherwise appear once for each shirt. One row per discount, summed.
   const discounts = Object.values(
     (cart?.discountAllocations ?? []).reduce<
@@ -101,8 +101,8 @@ export function CartSummary({cart, layout}: CartSummaryProps) {
         Baymard's checkout research is blunt about this: an open, empty promo
         field makes every shopper without a code feel they are overpaying, and
         sends a measurable share of them off-site coupon hunting — from which
-        many never return. Our discounts are automatic (2+ save 15%, 3+ save
-        20%), so almost nobody needs this field at all.
+        many never return. Our discounts are automatic (2+ save 10%, 3+ save
+        15%), so almost nobody needs this field at all.
         https://baymard.com/blog/checkout-usability-apply-buttons
       */}
       <CartCheckoutActions checkoutUrl={cart?.checkoutUrl} />
@@ -139,16 +139,16 @@ function CollectLadderHint({quantity}: {quantity: number}) {
   if (quantity <= 0) return null;
   const message =
     quantity === 1
-      ? 'Collect one more souvenir and save 15% on both.'
+      ? 'Collect one more souvenir and save 10% on both.'
       : quantity === 2
-        ? '15% off unlocked. A third town makes it 20%.'
-        : '20% off unlocked — the maximum. Well collected.';
+        ? '10% off unlocked. A third town makes it 15%.'
+        : '15% off unlocked — the maximum. Well collected.';
   return <p className="cart-ladder-hint">{message}</p>;
 }
 
-/** Progress toward the real $60 free-shipping threshold (Canada & US). */
+/** Progress toward the real $75 free-shipping threshold (United States only; Canada pays a flat rate). */
 function FreeShippingProgress({subtotal}: {subtotal: number}) {
-  const THRESHOLD = 60;
+  const THRESHOLD = 75;
   if (!subtotal) return null;
   const remaining = THRESHOLD - subtotal;
   const pct = Math.min(100, Math.round((subtotal / THRESHOLD) * 100));
@@ -166,8 +166,8 @@ function FreeShippingProgress({subtotal}: {subtotal: number}) {
       </div>
       <p>
         {remaining > 0
-          ? `$${remaining.toFixed(2)} USD away from free shipping.`
-          : 'Free shipping unlocked. The mail is on us.'}
+          ? `$${remaining.toFixed(2)} USD away from free US shipping.`
+          : 'Free US shipping unlocked. The mail is on us.'}
       </p>
     </div>
   );

@@ -3,8 +3,8 @@
  *
  * These mirror the live store configuration, so search engines and AI
  * assistants read the same promises the checkout keeps:
- * - Canada and US: $6.95 USD standard shipping, free from $60.
- * - Everywhere else: international shipping from $10 (EU $12.49, AU $11.99); UK paused.
+ * - US: $7.95 USD standard shipping, free from $75. Canada: $12.95 for the first shirt plus $5.50 each after, never free.
+ * - Everywhere else: international shipping from $13.95 (EU and AU $15.95); UK paused.
  * - Printing takes 5–10 business days; transit is 3–8 to the US and 6–12
  *   to Canada (the shipping policy in policies.ts says the same).
  * - Returns: 30 days from delivery, free of restocking fees.
@@ -44,8 +44,8 @@ export function shippingDetails() {
     },
   });
   return [
-    market('US', '6.95', [5, 10], [3, 8]),
-    market('CA', '6.95', [5, 10], [6, 12]),
+    market('US', '7.95', [5, 10], [3, 8]),
+    market('CA', '12.95', [5, 10], [6, 12]),
   ];
 }
 
@@ -99,8 +99,8 @@ export function siteGraph(origin: string) {
         description:
           'Faux-vintage souvenir t-shirts for more than 650 overlooked towns ' +
           'across Canada and the United States, printed on garment-dyed ' +
-          'Comfort Colors 1717 heavyweight cotton. $36 USD a shirt, 15% off ' +
-          'two, 20% off three or more. Ships to Canada, the US and worldwide.',
+          'Comfort Colors 1717 heavyweight cotton. $48 USD a shirt, 10% off ' +
+          'two, 15% off three or more. Ships to Canada, the US and worldwide.',
         areaServed: ['CA', 'US'],
         email: 'mediocresouvenir@stratosync.solutions',
         sameAs: ['https://instagram.com/mediocresouvenirco'],

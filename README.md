@@ -92,11 +92,12 @@ equivalent: `/blogs/*` → `/journal`, `/pages/:handle` → the real page,
 
 | Area | Setting |
 | --- | --- |
-| Price | $36 on every variant |
-| Collect ladder | Automatic: "Collect two: 15% off" (2+), "Collect three or more: 20% off" (3+); best one applies, no stacking |
+| Price | $48 S–XL, $54 2XL, $61 3XL (Printify cost is $17.79 / $22.21 / $25.72) |
+| Collect ladder | Automatic: "Collect two: 10% off" (2+), "Collect three or more: 15% off" (3+); best one applies, no stacking |
 | Welcome offer | Code `POSTCARDS10`: 10%, once per customer, does not stack with the ladder |
-| Shipping, CA & US | Market shipping option, USD: $6.95, free at $60+ |
-| Shipping, rest of world | Market shipping option, USD, value tiers that map to shirt count: $10 for one, +$4 per additional. Tiers assume every shirt is $36; revisit them if prices change. |
+| Shipping, US | Market shipping option, USD: $7.95, free at $75+ |
+| Shipping, Canada | Market shipping option, USD: $12.95 first shirt + $5.50 each after, never free (Printify charges $9.69 + $4.39) |
+| Shipping, rest of world | Market shipping option, USD, value tiers that map to shirt count: EU $15.95 + $5.50, AU $15.95 + $6.50, elsewhere $13.95 + $5.50 per additional shirt. Tiers assume $48 shirts at the ladder discounts; revisit them if prices change. |
 | Shipping profiles | Checkout reads the markets' shipping options, not delivery profiles. Printify publishes with its shipping template off, and any Printify profile is removed so its pass-through rates never reach checkout. |
 | Markets | Canada, United States, International (235 countries) |
 

@@ -1,8 +1,8 @@
 /** The horizontal furniture: announcement bar, marquee, trust bar. */
 
 const ANNOUNCEMENTS = [
-  'Free shipping over $60 · Canada & USA',
-  'Collect 2, save 15% · Collect 3, save 20%',
+  'Free US shipping over $75 · Canada from $12.95',
+  'Collect 2, save 10% · Collect 3, save 15%',
   'New: four vintage colours · Ivory, Bay, Blue Jean, Brick',
   'Printed to order on garment-dyed Comfort Colors 1717',
 ];
@@ -33,10 +33,10 @@ export function AnnouncementBar() {
 }
 
 const MARQUEE_ITEMS = [
-  'COLLECT 2 SAVE 15%',
+  'COLLECT 2 SAVE 10%',
   'NEW TOWNS WEEKLY',
   'GENUINE SOUVENIR',
-  'FREE SHIPPING $60+ USD',
+  'FREE US SHIPPING $75+ USD',
   'NOW SHIPPING WORLDWIDE',
 ];
 
@@ -67,8 +67,8 @@ const TRUST_ITEMS = [
     note: '30 days. No interrogation.',
   },
   {
-    title: 'Free shipping over $60',
-    note: 'In Canada and the US, in US dollars. Worldwide from $10.',
+    title: 'Free US shipping over $75',
+    note: 'In the US, in US dollars. Canada from $12.95, worldwide from $13.95.',
   },
   {
     title: 'Secure checkout',

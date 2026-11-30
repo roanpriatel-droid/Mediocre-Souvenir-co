@@ -190,11 +190,11 @@ const INCLUDED = [
     p: 'No interrogation, no restocking fee, no form asking you to rate your disappointment out of five. Size exchanges work the same way.',
   },
   {
-    h: 'Free shipping over $60 USD',
-    p: 'In Canada and the United States, which is two shirts and change — and two shirts is where the discount starts anyway. Everywhere else ships from $10.',
+    h: 'Free US shipping over $75 USD',
+    p: 'In the United States, which is two shirts — and two shirts is where the discount starts anyway. Canada ships for $12.95, everywhere else from $13.95.',
   },
   {
-    h: '15% off two, 20% off three',
+    h: '10% off two, 15% off three',
     p: 'Applied automatically at checkout. Mix any towns you like. There is no code to hunt for and no newsletter to join first.',
   },
   {
@@ -223,7 +223,7 @@ export function OrderIncludes() {
 const HOME_FAQS = [
   {
     q: 'How long does shipping take? Honestly?',
-    a: 'Longer than you would like, and we are sorry about that. Every shirt is printed after you order it, so allow 5–10 business days before it moves, then transit on top. Free over $60 in Canada and the US, which does not make the wait shorter but does make it cheaper. Elsewhere allow 13–35 days for transit.',
+    a: 'Longer than you would like, and we are sorry about that. Every shirt is printed after you order it, so allow 5–10 business days before it moves, then transit on top. Free over $75 in the US, which does not make the wait shorter but does make it cheaper. Canada is a flat $12.95 for the first shirt. Elsewhere allow 13–35 days for transit.',
   },
   {
     q: 'What if I do not like it?',
@@ -432,7 +432,7 @@ export function GiftBlock({
           </span>
         </li>
         <li>
-          <strong>Two shirts save 15%</strong>
+          <strong>Two shirts save 10%</strong>
           <span>
             Which is convenient, because you are going to want the one from your
             own town too.
