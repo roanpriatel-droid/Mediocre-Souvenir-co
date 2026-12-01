@@ -625,13 +625,16 @@ export function isRegionOpen(region: Region, status: RegionStatus): boolean {
   return region.status === 'open';
 }
 
-/** Price label for a card — a range collapses to one figure when it is flat. */
+/**
+ * Price label for a card — always the base (lowest) price, never a range.
+ * 2XL and 3XL cost more; the surcharge is shown on the product page once a
+ * size is chosen, so the card just says what a shirt costs.
+ */
 export function cardPriceLabel(product: SouvenirCard): string {
   const min = Number(product.priceRange.minVariantPrice.amount);
-  const max = Number(product.priceRange.maxVariantPrice.amount);
   const currency = product.priceRange.minVariantPrice.currencyCode;
   const symbol = currency === 'USD' || currency === 'CAD' ? '$' : '';
   const fmt = (value: number) =>
     `${symbol}${Number.isInteger(value) ? value : value.toFixed(2)}`;
-  return min === max ? fmt(min) : `${fmt(min)}–${fmt(max)}`;
+  return fmt(min);
 }
