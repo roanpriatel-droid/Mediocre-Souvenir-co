@@ -687,7 +687,8 @@ export default function ProductPage() {
               <div className="msc-accordion-body">
                 <p>
                   Printed to order — allow 5–10 business days before it moves,
-                  then transit. Free US shipping over $75. Thirty-day returns.
+                  then transit. Free US shipping over $75. Thirty-day returns. If we do
+                  not ship to your address, checkout will not let you pay.
                 </p>
                 <ul className="policy-list">
                   {CARE_LINES.map((line) => (

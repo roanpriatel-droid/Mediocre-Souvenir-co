@@ -101,7 +101,7 @@ const shipping: PolicyDoc = {
         'Everywhere else: $13.95 for the first shirt and $5.50 for each additional shirt. The free-shipping threshold applies to the United States only.',
         'We are not shipping to the United Kingdom at the moment. Orders to a UK address cannot be placed at checkout.',
         'Every figure on this store, shipping included, is US dollars.',
-        'The rate is shown at checkout before you pay.',
+        'The rate is shown at checkout before you pay. If we do not ship to your address, no shipping option appears and checkout will not let you place the order, so you are never charged for something we cannot send.',
         'There is one shipping speed. We offer no expedited option, because printing sets the floor and no carrier can move it.',
       ],
     },

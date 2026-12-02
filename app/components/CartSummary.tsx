@@ -90,7 +90,10 @@ export function CartSummary({cart, layout}: CartSummaryProps) {
           </dd>
         </dl>
       ) : null}
-      <p className="cart-shipping-note">Shipping is calculated at checkout.</p>
+      <p className="cart-shipping-note">
+        Shipping is calculated at checkout. If we cannot ship to your address,
+        checkout will say so and you will not be charged.
+      </p>
       <FreeShippingProgress subtotal={discountedTotal} />
       <CollectLadderHint quantity={cart?.totalQuantity ?? 0} />
 

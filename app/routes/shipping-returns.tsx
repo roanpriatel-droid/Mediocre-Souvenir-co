@@ -128,6 +128,10 @@ const FAQS = [
     a: 'Yes. We ship to street addresses in 227 countries, including every one with actual tourism except, for now, the United Kingdom. The shirt will not comment on your surroundings.',
   },
   {
+    q: 'What if you do not ship to my country?',
+    a: 'Then checkout will not let you place the order. Enter your address and, if we cannot ship there, no shipping option appears and the Pay button stays off, so you are never charged for a shirt we cannot send. Every shirt ships to the same places, so this depends on the address, not the town on the shirt. Not shipping at the moment: the United Kingdom, and a few countries under sanctions or without reliable post.',
+  },
+  {
     q: 'How much is shipping?',
     a: 'In the United States: free over $75 — two shirts, once the multi-town discount applies — and a flat $7.95 below that. Canada: $12.95 for the first shirt and $5.50 for each one after. The EU: $15.95 and $5.50. Australia: $15.95 and $6.50. Everywhere else: $13.95 and $5.50. We are not shipping to the United Kingdom at the moment. Every figure is US dollars, so a Canadian order is charged in USD too.',
   },
