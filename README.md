@@ -99,7 +99,8 @@ equivalent: `/blogs/*` → `/journal`, `/pages/:handle` → the real page,
 | Shipping, Canada | Market shipping option, USD: $12.95 first shirt + $5.50 each after, never free (Printify charges $9.69 + $4.39) |
 | Shipping, rest of world | Market shipping option, USD, value tiers that map to shirt count: EU $15.95 + $5.50, AU $15.95 + $6.50, elsewhere $13.95 + $5.50 per additional shirt. Tiers assume $42 shirts at the ladder discounts; revisit them if prices change. |
 | Shipping profiles | Checkout reads the markets' shipping options, not delivery profiles. Printify publishes with its shipping template off, and any Printify profile is removed so its pass-through rates never reach checkout. |
-| Markets | Canada, United States, International (235 countries) |
+| Markets | Canada, United States, EU, Australia, International (221 countries ship in total; UK paused) |
+| Checkout domain | `checkout.mediocresouvenir.com` is Shopify's primary domain, so cart checkout URLs land there. Code falls back to it when `PUBLIC_CHECKOUT_DOMAIN` is unset. |
 
 ## Oxygen environment variables
 

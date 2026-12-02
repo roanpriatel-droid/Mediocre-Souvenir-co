@@ -6,6 +6,13 @@
  */
 export const SITE_URL = 'https://mediocresouvenir.com';
 
+/**
+ * Shopify's primary (checkout) domain. Shopify returns cart checkout URLs on
+ * it, and Hydrogen's consent banner and CSP must name it. Used when the
+ * PUBLIC_CHECKOUT_DOMAIN environment variable is unset in Oxygen.
+ */
+export const CHECKOUT_DOMAIN = 'checkout.mediocresouvenir.com';
+
 const PUBLIC_HOSTS = new Set(['mediocresouvenir.com', 'www.mediocresouvenir.com']);
 
 function isLocal(hostname: string): boolean {

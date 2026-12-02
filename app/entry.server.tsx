@@ -6,7 +6,7 @@ import {
   type HydrogenRouterContextProvider,
 } from '@shopify/hydrogen';
 import type {EntryContext} from 'react-router';
-import {isPublicHost} from '~/lib/site-origin';
+import {CHECKOUT_DOMAIN, isPublicHost} from '~/lib/site-origin';
 
 export default async function handleRequest(
   request: Request,
@@ -17,12 +17,11 @@ export default async function handleRequest(
 ) {
   const {nonce, header, NonceProvider} = createContentSecurityPolicy({
     shop: {
-      // Falling back to the store domain matters: with this unset, Hydrogen's
+      // A fallback matters: with this unset, Hydrogen's
       // Analytics.Provider throws "consent.checkoutDomain is required" on
       // every page, which was disabling customer-privacy consent and all
       // Shopify analytics site-wide.
-      checkoutDomain:
-        context.env.PUBLIC_CHECKOUT_DOMAIN ?? context.env.PUBLIC_STORE_DOMAIN,
+      checkoutDomain: context.env.PUBLIC_CHECKOUT_DOMAIN ?? CHECKOUT_DOMAIN,
       storeDomain: context.env.PUBLIC_STORE_DOMAIN,
     },
     /*

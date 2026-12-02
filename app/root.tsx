@@ -1,4 +1,4 @@
-import {siteOrigin} from '~/lib/site-origin';
+import {CHECKOUT_DOMAIN, siteOrigin} from '~/lib/site-origin';
 import {MarketingPixels} from '~/components/MarketingPixels';
 import {siteGraph} from '~/lib/schema';
 import {Analytics, getShopAnalytics, useNonce} from '@shopify/hydrogen';
@@ -107,7 +107,7 @@ export async function loader(args: Route.LoaderArgs) {
     consent: {
       // Same fallback as the CSP: unset in Oxygen today, and its absence
       // throws in Analytics.Provider on every route.
-      checkoutDomain: env.PUBLIC_CHECKOUT_DOMAIN ?? env.PUBLIC_STORE_DOMAIN,
+      checkoutDomain: env.PUBLIC_CHECKOUT_DOMAIN ?? CHECKOUT_DOMAIN,
       storefrontAccessToken: env.PUBLIC_STOREFRONT_API_TOKEN,
       // Shopify's cookie banner, shown only where the law calls for one
       // (set up under Settings > Customer privacy).
