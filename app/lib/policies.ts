@@ -58,10 +58,12 @@ const shipping: PolicyDoc = {
     {
       heading: 'Where we ship, and where from',
       paragraphs: [
-        'We ship to street addresses in 227 countries: everywhere the mail goes ' +
-          'except, for now, the United Kingdom, and a few countries under ' +
-          'sanctions or without reliable post (among them Russia, Belarus, ' +
-          'Afghanistan and Yemen). The shirts commemorate ' +
+        'We ship to street addresses in 221 countries: everywhere the mail goes ' +
+          'except, for now, the United Kingdom, and a few countries and remote ' +
+          'territories under sanctions or without reliable post (among them ' +
+          'Russia, Belarus, Cuba, Iran, North Korea, Syria, Afghanistan and Yemen). ' +
+          'The store only offers checkout to countries our printer can reach, so ' +
+          'an address outside that list cannot place an order. The shirts commemorate ' +
           'North American towns, but we will post one to anywhere the mail ' +
           'goes, which we recognise is a strange service to offer and offer ' +
           'anyway.',
